@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="images/db.ico" rel="icon" type="image/x-icon" />
+    <title>SuperFan Steam Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="steamban row1">
+      <img src="images/steamtab.png" class="fill" />
+    </div>
+    <div class="row2">
+      <div class="column1 blue">
+        <div
+          class="steamgray box1 center-content"
+          onclick="changePictureDeltarune()"
+        >
+          <img src="images/deltalogo.png" class="fill" />
+        </div>
+        <div
+          class="steamgray box1 center-content"
+          onclick="changePictureCyberPunk()"
+        >
+          <img src="images/cybrpunklogo.png" class="fill" id="cyber" />
+        </div>
+        <div
+          class="steamgray box1 center-content"
+          onclick="changePictureOmori()"
+        >
+          <img src="images/bulb.png" class="fill" />
+        </div>
+        <div
+          class="steamgray box1 center-content"
+          onclick="changePictureBloons()"
+        >
+          <img src="images/bloonslogo.png" class="fill" />
+        </div>
+        <div
+          class="steamgray box1 center-content"
+          onclick="changePicturePersona()"
+        >
+          <img src="images/p4glogo.png" class="fill" />
+        </div>
+      </div>
+      <div class="column2 orange">
+        <div class="black row3 center-content">
+          <img src="images/dbanner2.jpg" class="fill" id="banner" />
+        </div>
+        <div class="steamblue row5">
+          <div class="steamblue row4">
+            <div class="steamblue box2 center-content">
+              <img src="images/deltarune.png" class="fill" id="img1" />
+            </div>
+            <div class="steamblue box2 center-content">
+              <img src="images/deltarunegif.gif" class="fill" id="img2" />
+            </div>
+          </div>
+          <div class="red row4">
+            <div class="steamblue box2">
+              <img src="images/deltaruned.png" class="fill" id="img3" />
+            </div>
+            <div class="steamblue box2">
+              <div class="review-area" id="reviewArea">
+                <h3>Write a Review</h3>
+                <textarea id="reviewInput"></textarea>
+                <button onclick="postReview()">Post Review</button>
+              </div>
+              <div class="review-display"id="reviewDisplay"style="display: none">
+                <h2>Recent Review</h2>
+                <p id="reviewText"></p>
+                <p class="recommended">✓ Review Posted!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
